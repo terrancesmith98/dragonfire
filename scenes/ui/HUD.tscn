@@ -1,0 +1,42 @@
+[gd_scene load_steps=3 format=3 uid="uid://f4g5h6i7j8k9"]
+
+[ext_resource type="Script" path="res://scripts/ui/HUD.gd" id="1_0"]
+[ext_resource type="PackedScene" uid="uid://e3f4g5h6i7j8" path="res://scenes/ui/StatBar.tscn" id="2_0"]
+
+[node name="HUD" type="Control"]
+layout_mode = 3
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -250.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = 150.0
+grow_horizontal = 0
+grow_vertical = 0
+script = ExtResource("1_0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HealthBar" parent="VBoxContainer" instance=ExtResource("2_0")]
+stat_name = "Health"
+stat_color = Color(1, 0, 0, 1)
+
+[node name="EnergyBar" parent="VBoxContainer" instance=ExtResource("2_0")]
+stat_name = "Energy"
+stat_color = Color(0, 1, 0, 1)
+
+[node name="ThirstBar" parent="VBoxContainer" instance=ExtResource("2_0")]
+stat_name = "Thirst"
+stat_color = Color(0, 0.5, 1, 1)
+
+[node name="HungerBar" parent="VBoxContainer" instance=ExtResource("2_0")]
+stat_name = "Hunger"
+stat_color = Color(1, 0.5, 0, 1)
+

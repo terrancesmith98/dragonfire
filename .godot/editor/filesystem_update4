@@ -1,0 +1,6 @@
+res://scripts/ui/ShopUI.gd
+res://scripts/systems/ItemDatabase.gd
+res://scripts/systems/CombatManager.gd
+res://scripts/ui/CharacterCreation.gd
+res://scripts/systems/GameManager.gd
+res://scripts/ui/DialogueUI.gd
